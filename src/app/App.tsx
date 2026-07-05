@@ -21,8 +21,8 @@ const C = {
 };
 
 // ── data ──────────────────────────────────────────────────────────────────
-const PHONE   = "+234 803 000 0000";
-const WA_LINK = "https://wa.me/2348030000000";
+const PHONE   = "+234 814 337 4302";
+const WA_LINK = "https://wa.me/2348143374302";
 const EMAIL   = "info@sahdamsplumbing.com.ng";
 const ADDRESS = "12 Orchid Road, Lekki Phase 2, Lagos";
 

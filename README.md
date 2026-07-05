@@ -124,8 +124,8 @@ sah-dams-plumbing-solution/
 
 | Detail | Value |
 |---|---|
-| Phone | +234 803 000 0000 |
-| WhatsApp | [wa.me/2348030000000](https://wa.me/2348030000000) |
+| Phone | +234 814 337 4302 |
+| WhatsApp | [wa.me/2348143374302](https://wa.me/2348143374302) |
 | Email | info@sahdamsplumbing.com.ng |
 | Address | 12 Orchid Road, Lekki Phase 2, Lagos |
 
